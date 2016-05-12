@@ -1,5 +1,7 @@
 PRs will sometimes need to make changes to the database. Reviewing those can be difficult because the diffs have so much noise, but these methods make it at least manageable.
 
+Sometimes turning off line-wrapping in your `GIT_PAGER` is enough, though. In `less`, that's done with `-S`.
+
 ### Setup for both methods
 
 * Move the clean, original database to `{database_name}_master`
