@@ -6,6 +6,8 @@ PRs will sometimes need to make changes to the database. Reviewing those can be 
 * Checkout the PR branch
 * Import the new `provision/{database_name}.sql` file as {database_name}
 
+In both methods, it'll be easier if you're only comparing the tables that have changes, rather than the entire database. You can revert any changes in tables that aren't relevant to the PR.
+
 ### Summary method
 This is the normal method, and works best when you just need to skim the changes to make sure they make sense and that nothing out of the ordinary is there.
 
@@ -25,7 +27,7 @@ props @atimmer
 
 ### Detailed method
 
-This works best in cases where it'd be advantagous for the diff tool to have knowledge of MySQL and/or you want to review the changes in detail. 
+This works best in cases where it'd be advantageous for the diff tool to have knowledge of MySQL and/or you want to review the changes in detail. 
 
 The diff in this method is about 10x the size of the first method, though, so in some cases it might be easier to use first method and then manually compare in Sequel Pro when you run into occasional oddities.
 
